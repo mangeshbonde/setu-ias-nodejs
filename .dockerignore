@@ -1,0 +1,11 @@
+node_modules
+client/node_modules
+client/dist
+.git
+.github
+.gitignore
+*.md
+private
+private.pub
+*.pem
+*.key

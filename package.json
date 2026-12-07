@@ -1,0 +1,16 @@
+{
+  "name": "setu-ias-portal",
+  "version": "1.0.0",
+  "description": "SETU IAS MPSC & UPSC Full-Stack Node.js + React Website with Scroll-Triggered Parallax Backgrounds & Direct WhatsApp Integration",
+  "main": "server/index.js",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install",
+    "build": "cd client && npm install && npm run build",
+    "start": "node server/index.js",
+    "dev": "cd client && npm run dev"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
