@@ -22,10 +22,9 @@ jobs:
           key: ${{ secrets.SSH_KEY }}
           script_stop: true
           script: |
-            REPO_DIR="$HOME/${{ github.event.repository.name }}"
-            if [ ! -d "$REPO_DIR/.git" ]; then
-              git clone https://github.com/${{ github.repository }}.git "$REPO_DIR"
+            if [ ! -d "$HOME/setu-ias-nodejs/.git" ]; then
+              git clone https://github.com/mangeshbonde/setu-ias-nodejs.git "$HOME/setu-ias-nodejs"
             fi
-            cd "$REPO_DIR"
+            cd "$HOME/setu-ias-nodejs"
             git pull
             docker compose up -d --build
