@@ -157,7 +157,7 @@ export default function App() {
                 href="#contact"
                 className="btn-shine inline-flex items-center gap-2.5 bg-orange-600 hover:bg-orange-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-orange-600/25 transition-all"
               >
-                <span>Book 1-on-1 Strategy Session</span>
+                <span>Book 1-on-1 Strategy Session now</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
